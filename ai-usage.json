@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:27:49",
+  "generated_at": "2026-12-03T09:02:58",
   "bots": [
     {
       "name": "Venat",
@@ -13,33 +13,33 @@
       },
       "usage_1d": {
         "sessions": 2,
-        "messages": 16,
+        "messages": 18,
         "user_messages": 2,
-        "tool_calls": 7,
-        "input_tokens": 84998,
-        "output_tokens": 378,
-        "total_tokens": 123904,
+        "tool_calls": 9,
+        "input_tokens": 104305,
+        "output_tokens": 491,
+        "total_tokens": 160476,
         "models": [
           {
             "model": "gpt-6-luna",
             "sessions": 2,
-            "tokens": 123904
+            "tokens": 160476
           }
         ]
       },
       "usage_7d": {
-        "sessions": 12,
-        "messages": 249,
-        "user_messages": 23,
-        "tool_calls": 117,
-        "input_tokens": 808020,
-        "output_tokens": 20156,
-        "total_tokens": 4900112,
+        "sessions": 13,
+        "messages": 261,
+        "user_messages": 24,
+        "tool_calls": 124,
+        "input_tokens": 874241,
+        "output_tokens": 20530,
+        "total_tokens": 5014579,
         "models": [
           {
             "model": "gpt-6-luna",
-            "sessions": 12,
-            "tokens": 4900112
+            "sessions": 13,
+            "tokens": 5014579
           }
         ]
       }
@@ -56,33 +56,33 @@
       },
       "usage_1d": {
         "sessions": 1,
-        "messages": 8,
+        "messages": 18,
         "user_messages": 1,
-        "tool_calls": 3,
-        "input_tokens": 25609,
-        "output_tokens": 313,
-        "total_tokens": 46914,
+        "tool_calls": 8,
+        "input_tokens": 20841,
+        "output_tokens": 1093,
+        "total_tokens": 140974,
         "models": [
           {
             "model": "gpt-5.6-sol",
             "sessions": 1,
-            "tokens": 46914
+            "tokens": 140974
           }
         ]
       },
       "usage_7d": {
         "sessions": 7,
-        "messages": 100,
+        "messages": 102,
         "user_messages": 7,
-        "tool_calls": 44,
-        "input_tokens": 137024,
-        "output_tokens": 5368,
-        "total_tokens": 653368,
+        "tool_calls": 45,
+        "input_tokens": 130965,
+        "output_tokens": 5311,
+        "total_tokens": 687060,
         "models": [
           {
             "model": "gpt-5.6-sol",
             "sessions": 7,
-            "tokens": 653368
+            "tokens": 687060
           }
         ]
       }
