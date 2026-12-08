@@ -3,9 +3,9 @@
   "assistant": "Venat",
   "model": "N/A",
   "provider": "N/A",
-  "last_updated": "2026-12-08 09:51",
+  "last_updated": "2026-12-08 12:47",
   "gateway": "ok",
-  "today_messages": 175,
+  "today_messages": 123,
   "total_tokens_today": "N/A",
   "cron_jobs": [
     {
@@ -13,16 +13,16 @@
       "id": "1df07340b33e",
       "name": "status.json silent sync",
       "schedule": "every 15m",
-      "next_run": "2026-12-08 10:06:40.918755",
-      "last_run": "2026-12-08 09:35:42.053486"
+      "next_run": "2026-12-08 13:02:40.428279",
+      "last_run": "2026-12-08 12:31:41.609283"
     },
     {
       "status": "運行中",
       "id": "8601056c001e",
       "name": "台股 Dashboard＋個股盤中價格紀錄（09:02 起每 15 分）",
       "schedule": "2,17,32,47 9-12 * * *",
-      "next_run": "2026-12-08 10:02:00",
-      "last_run": "2026-12-08 09:49:01.559692"
+      "next_run": "2026-12-09 09:02:00",
+      "last_run": "2026-12-08 12:33:59.654396"
     },
     {
       "status": "運行中",
@@ -37,8 +37,8 @@
       "id": "91031e3d7617",
       "name": "監視器用 Endurance microSD 好價追蹤",
       "schedule": "every 360m",
-      "next_run": "2026-12-08 12:23:46.793218",
-      "last_run": "2026-12-08 06:23:46.793218"
+      "next_run": "2026-12-08 18:24:46.954949",
+      "last_run": "2026-12-08 12:24:46.954949"
     },
     {
       "status": "運行中",
@@ -53,16 +53,16 @@
       "id": "ce18c7f9aeff",
       "name": "哈利波特繁中紙本套書低價追蹤",
       "schedule": "every 360m",
-      "next_run": "2026-12-08 10:42:22.955986",
-      "last_run": "2026-12-08 04:42:22.955986"
+      "next_run": "2026-12-08 16:44:19.440468",
+      "last_run": "2026-12-08 10:44:19.440468"
     },
     {
       "status": "運行中",
       "id": "2612fb5ebee7",
       "name": "PS5 Slim／Pro 原廠外接光碟機價格追蹤",
-      "schedule": "every 120m",
-      "next_run": "2026-12-08 10:29:52.439606",
-      "last_run": "2026-12-08 08:29:52.439606"
+      "schedule": "every day at 9am",
+      "next_run": "2026-12-09 09:00:00",
+      "last_run": "2026-12-08 12:41:01.499752"
     },
     {
       "status": "運行中",
