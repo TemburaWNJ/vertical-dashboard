@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:33:29",
+  "generated_at": "2026-12-09T09:48:28",
   "bots": [
     {
       "name": "Venat",
@@ -13,33 +13,33 @@
       },
       "usage_1d": {
         "sessions": 7,
-        "messages": 74,
-        "user_messages": 7,
-        "tool_calls": 33,
-        "input_tokens": 218734,
-        "output_tokens": 3471,
-        "total_tokens": 741629,
+        "messages": 86,
+        "user_messages": 9,
+        "tool_calls": 37,
+        "input_tokens": 240877,
+        "output_tokens": 4237,
+        "total_tokens": 855546,
         "models": [
           {
             "model": "gpt-6-luna",
             "sessions": 7,
-            "tokens": 741629
+            "tokens": 855546
           }
         ]
       },
       "usage_7d": {
         "sessions": 32,
-        "messages": 445,
-        "user_messages": 50,
-        "tool_calls": 208,
-        "input_tokens": 1243642,
-        "output_tokens": 26507,
-        "total_tokens": 5591813,
+        "messages": 457,
+        "user_messages": 52,
+        "tool_calls": 212,
+        "input_tokens": 1265785,
+        "output_tokens": 27273,
+        "total_tokens": 5705730,
         "models": [
           {
             "model": "gpt-6-luna",
             "sessions": 32,
-            "tokens": 5591813
+            "tokens": 5705730
           }
         ]
       }
