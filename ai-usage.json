@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:28:30",
+  "generated_at": "2026-12-24T09:03:36",
   "bots": [
     {
       "name": "Venat",
@@ -13,33 +13,33 @@
       },
       "usage_1d": {
         "sessions": 2,
-        "messages": 32,
+        "messages": 31,
         "user_messages": 2,
-        "tool_calls": 18,
-        "input_tokens": 53932,
-        "output_tokens": 1126,
-        "total_tokens": 253194,
+        "tool_calls": 15,
+        "input_tokens": 54186,
+        "output_tokens": 1504,
+        "total_tokens": 330075,
         "models": [
           {
             "model": "gpt-6-luna",
             "sessions": 2,
-            "tokens": 253194
+            "tokens": 330075
           }
         ]
       },
       "usage_7d": {
         "sessions": 14,
-        "messages": 184,
+        "messages": 192,
         "user_messages": 14,
-        "tool_calls": 97,
-        "input_tokens": 368605,
-        "output_tokens": 9000,
-        "total_tokens": 1677241,
+        "tool_calls": 101,
+        "input_tokens": 355399,
+        "output_tokens": 8883,
+        "total_tokens": 1760473,
         "models": [
           {
             "model": "gpt-6-luna",
             "sessions": 14,
-            "tokens": 1677241
+            "tokens": 1760473
           }
         ]
       }
@@ -59,14 +59,14 @@
         "messages": 8,
         "user_messages": 1,
         "tool_calls": 3,
-        "input_tokens": 13520,
-        "output_tokens": 349,
-        "total_tokens": 46998,
+        "input_tokens": 13416,
+        "output_tokens": 392,
+        "total_tokens": 46800,
         "models": [
           {
             "model": "gpt-5.6-sol",
             "sessions": 1,
-            "tokens": 46998
+            "tokens": 46800
           }
         ]
       },
@@ -75,14 +75,14 @@
         "messages": 85,
         "user_messages": 7,
         "tool_calls": 37,
-        "input_tokens": 133911,
-        "output_tokens": 4082,
-        "total_tokens": 580029,
+        "input_tokens": 133829,
+        "output_tokens": 4195,
+        "total_tokens": 580051,
         "models": [
           {
             "model": "gpt-5.6-sol",
             "sessions": 7,
-            "tokens": 580029
+            "tokens": 580051
           }
         ]
       }
