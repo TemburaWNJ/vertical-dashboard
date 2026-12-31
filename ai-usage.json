@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:28:09",
+  "generated_at": "2026-12-31T09:04:20",
   "bots": [
     {
       "name": "Venat",
@@ -16,14 +16,14 @@
         "messages": 31,
         "user_messages": 2,
         "tool_calls": 15,
-        "input_tokens": 64968,
-        "output_tokens": 2544,
-        "total_tokens": 412197,
+        "input_tokens": 65593,
+        "output_tokens": 3107,
+        "total_tokens": 416398,
         "models": [
           {
             "model": "gpt-6-luna",
             "sessions": 2,
-            "tokens": 412197
+            "tokens": 416398
           }
         ]
       },
@@ -32,14 +32,14 @@
         "messages": 192,
         "user_messages": 14,
         "tool_calls": 95,
-        "input_tokens": 388696,
-        "output_tokens": 12170,
-        "total_tokens": 2177675,
+        "input_tokens": 400103,
+        "output_tokens": 13773,
+        "total_tokens": 2263998,
         "models": [
           {
             "model": "gpt-6-luna",
             "sessions": 14,
-            "tokens": 2177675
+            "tokens": 2263998
           }
         ]
       }
@@ -66,17 +66,17 @@
       },
       "usage_7d": {
         "sessions": 7,
-        "messages": 85,
+        "messages": 79,
         "user_messages": 7,
-        "tool_calls": 38,
-        "input_tokens": 95941,
-        "output_tokens": 5056,
-        "total_tokens": 523295,
+        "tool_calls": 35,
+        "input_tokens": 82525,
+        "output_tokens": 4664,
+        "total_tokens": 476495,
         "models": [
           {
             "model": "gpt-5.6-sol",
-            "sessions": 6,
-            "tokens": 523295
+            "sessions": 5,
+            "tokens": 476495
           }
         ]
       }
